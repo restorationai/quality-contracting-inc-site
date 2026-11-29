@@ -40,6 +40,19 @@ The signed work-authorization form defines what work will be performed, in what 
 
 Quality Contracting, Inc. operates as a licensed contractor under Massachusetts state regulations. Our liability is limited to the work described in the signed agreement and any written change orders. We are not liable for pre-existing conditions, hidden damage discovered after work is complete, or outcomes resulting from decisions made by the property owner or other trades.
 
+## SMS / Text Messaging Terms
+
+Quality Contracting, Inc. runs the QCI Restoration customer care text program for customers and people who ask us to contact them about our services. By providing your mobile number and opting in (for example, by checking the text consent box on our contact or estimate form, or by asking us on a call to text you), you agree to these terms.
+
+- **Program:** QCI Restoration customer care texts about your request: confirmations, scheduling, appointment reminders, technician arrival times, job updates, and follow-up after the job. We do not send marketing texts to anyone who has not separately opted in to them.
+- **Message frequency:** Message frequency varies.
+- **Cost:** Msg and data rates may apply.
+- **Opting out and help:** Reply STOP to opt out, HELP for help. After STOP you will receive one final message confirming you have been unsubscribed, and no further texts will be sent unless you opt in again.
+- **Support:** call us at (508) 756-8800 or email info@qualitycontracting.us.
+- **Not a condition of purchase:** consent to receive text messages is not a condition of purchasing any goods or services from us.
+- **Carriers:** Carriers are not liable for delayed or undelivered messages.
+- **Privacy:** we never share or sell your mobile number or your text messaging opt-in data and consent with third parties or affiliates for marketing purposes. See our [Privacy Policy](/privacy/).
+
 ## Dispute Resolution
 
 If a dispute arises from a project or from use of this website, we ask that you contact us first at (508) 756-8800 or info@qualitycontracting.us so we can attempt to resolve it directly. If direct resolution is not possible, disputes will be governed by the laws of the Commonwealth of Massachusetts, and any legal proceedings will take place in Worcester County.

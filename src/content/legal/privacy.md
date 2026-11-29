@@ -31,13 +31,21 @@ We do not use tracking pixels, behavioral ad networks, or session-recording tool
 
 ## How We Use Your Information
 
-Information you submit is used to respond to your inquiry, schedule on-site estimates, and, if you authorize us to coordinate with your insurance carrier, to document and communicate the scope of loss on your behalf. We do not use your contact details for marketing campaigns, and we do not sell, rent, or trade your information to third parties under any circumstances.
+Information you submit is used to respond to your inquiry, schedule on-site estimates, and, if you authorize us to coordinate with your insurance carrier, to document and communicate the scope of loss on your behalf. We only contact you about your request or services you asked about, and we do not sell, rent, or trade your information to third parties under any circumstances.
 
 If you ask us to work directly with your insurer, we share only the documentation relevant to your claim (photos, moisture readings, scope of work) and only with your explicit authorization.
 
 ## Retention
 
 Contact and project records are retained for as long as necessary to fulfill the services you requested and to meet Massachusetts contractor recordkeeping requirements, typically seven years. Analytics data is aggregated and does not persist in a form that identifies individual visitors.
+
+## Text Messaging and Mobile Information
+
+Quality Contracting, Inc. sends text messages to people who give us their mobile number on our website forms or who ask us to contact them. We text you about your request: appointment scheduling and reminders, technician arrival times, job updates, and service follow-up after the job, such as a request to review our work.
+
+By providing your mobile number and opting in (for example, by checking the text consent box on our contact or estimate form, or by asking us on a call to text you), you agree to receive text messages from Quality Contracting, Inc. Consent to receive texts is not a condition of any purchase. Message frequency varies. Msg and data rates may apply. Reply STOP to opt out, HELP for help, or call us at (508) 756-8800. Full texting terms are in our [Terms of Service](/terms/).
+
+Mobile phone numbers and text message opt-in data are never shared with or sold to third parties or affiliates for marketing purposes. Text messaging originator opt-in data and consent will not be shared with any third parties. Quality Contracting, Inc. collects your mobile number and your text opt-in consent (including when and how you gave it) only to send the messages you agreed to receive and to honor opt-out requests.
 
 ## Your Rights
 
