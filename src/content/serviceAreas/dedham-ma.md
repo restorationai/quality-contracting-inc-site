@@ -1,0 +1,23 @@
+---
+archetype: "service-area"
+title: "Restoration Services in Dedham, MA | QCI Restoration"
+h1: "Restoration Services in Dedham"
+meta_description: "Serving Dedham, MA with 24/7 water, fire, mold, and storm damage restoration. Experienced team. Call (508) 756-8800."
+primary_keyword: "restoration services dedham"
+secondary_keywords: ["dedham restoration company", "damage restoration dedham", "dedham disaster restoration"]
+search_intent: "local_commercial"
+priority: 4.8
+plan_hash: "ecb93aebe049fc9b"
+generated_at: "2026-12-15T17:07:21.559481+00:00"
+manual_override: false
+internal_links: ["/service-areas/", "/contact/", "/service-areas/dedham-ma/mold-remediation/", "/service-areas/dedham-ma/roofing/", "/service-areas/dedham-ma/water-damage-restoration/", "/service-areas/dedham-ma/carpet-cleaning/", "/service-areas/auburn-ma/", "/service-areas/amherst-town-ma/", "/service-areas/athol-ma/"]
+breadcrumb: [{"name": "Home", "url": "/"}, {"name": "Service Areas", "url": "/service-areas/"}, {"name": "Dedham"}]
+faq: []
+area_slug: "dedham-ma"
+city: "Dedham"
+state: "MA"
+primary: false
+---
+<!-- Page body not yet generated. Run `build_site.py render --slug quality-contracting-inc` to populate. The frontmatter above is the source-of-truth metadata from the plan. -->
+
+Placeholder content for Restoration Services in Dedham.
