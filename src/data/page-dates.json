@@ -235,6 +235,30 @@
   "modified": "2026-12-07",
   "published": "2026-07-28"
  },
+ "/service-areas/amherst-town-ma/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/amherst-town-ma/water-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/athol-ma/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/athol-ma/lead-paint-abatement/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/athol-ma/mold-remediation/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/athol-ma/water-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
  "/service-areas/auburn-ma/": {
   "modified": "2026-12-07",
   "published": "2026-07-28"
@@ -275,6 +299,10 @@
   "modified": "2026-12-07",
   "published": "2026-09-23"
  },
+ "/service-areas/bellingham-ma/roofing/": {
+  "modified": "2026-12-15",
+  "published": "2026-09-23"
+ },
  "/service-areas/bellingham-ma/upholstery-cleaning/": {
   "modified": "2026-12-07",
   "published": "2026-09-30"
@@ -287,9 +315,33 @@
   "modified": "2026-12-07",
   "published": "2026-10-04"
  },
+ "/service-areas/brookfield-ma/air-duct-cleaning/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/brookfield-ma/carpet-cleaning/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/brookfield-ma/mold-remediation/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/brookfield-ma/upholstery-cleaning/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
  "/service-areas/brookfield-ma/water-damage-restoration/": {
   "modified": "2026-12-07",
   "published": "2026-10-04"
+ },
+ "/service-areas/chepachet-ri/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/chepachet-ri/water-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
  },
  "/service-areas/cordaville-ma/": {
   "modified": "2026-12-07",
@@ -298,6 +350,70 @@
  "/service-areas/cordaville-ma/water-damage-restoration/": {
   "modified": "2026-12-07",
   "published": "2026-10-04"
+ },
+ "/service-areas/cranston-ri/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/cranston-ri/carpet-cleaning/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/cranston-ri/fire-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/cranston-ri/general-contracting/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/cranston-ri/mold-remediation/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/cranston-ri/roofing/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/cranston-ri/sewage-cleanup/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/cranston-ri/water-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/danielson-ct/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/danielson-ct/storm-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/danielson-ct/water-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/dedham-ma/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/dedham-ma/carpet-cleaning/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/dedham-ma/mold-remediation/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/dedham-ma/roofing/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/dedham-ma/water-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
  },
  "/service-areas/east-brookfield-ma/": {
   "modified": "2026-12-07",
@@ -314,6 +430,10 @@
  "/service-areas/east-douglas-ma/fire-damage-restoration/": {
   "modified": "2026-12-07",
   "published": "2026-09-20"
+ },
+ "/service-areas/east-douglas-ma/lead-paint-abatement/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
  },
  "/service-areas/east-douglas-ma/mold-remediation/": {
   "modified": "2026-12-07",
@@ -354,6 +474,38 @@
  "/service-areas/fiskdale-ma/water-damage-restoration/": {
   "modified": "2026-12-07",
   "published": "2026-09-20"
+ },
+ "/service-areas/fitchburg-ma/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/fitchburg-ma/asbestos-abatement/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/fitchburg-ma/carpet-cleaning/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/fitchburg-ma/general-contracting/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/fitchburg-ma/lead-paint-abatement/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/fitchburg-ma/roofing/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/fitchburg-ma/storm-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/fitchburg-ma/water-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
  },
  "/service-areas/framingham-ma/": {
   "modified": "2026-12-07",
@@ -431,9 +583,61 @@
   "modified": "2026-12-07",
   "published": "2026-09-22"
  },
+ "/service-areas/gardner-ma/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/gardner-ma/air-duct-cleaning/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/gardner-ma/asbestos-abatement/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/gardner-ma/general-contracting/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/gardner-ma/lead-paint-abatement/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/gardner-ma/mold-remediation/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/gardner-ma/roofing/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/gardner-ma/water-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/greenville-ri/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/greenville-ri/general-contracting/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/greenville-ri/water-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
  "/service-areas/hopedale-ma/": {
   "modified": "2026-12-07",
   "published": "2026-10-04"
+ },
+ "/service-areas/hopedale-ma/asbestos-abatement/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/hopedale-ma/lead-paint-abatement/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
  },
  "/service-areas/hopedale-ma/water-damage-restoration/": {
   "modified": "2026-12-07",
@@ -471,6 +675,10 @@
   "modified": "2026-12-07",
   "published": "2026-08-11"
  },
+ "/service-areas/hopkinton-ma/general-contracting/": {
+  "modified": "2026-12-15",
+  "published": "2026-09-23"
+ },
  "/service-areas/hopkinton-ma/mold-remediation/": {
   "modified": "2026-12-07",
   "published": "2026-08-11"
@@ -503,6 +711,10 @@
   "modified": "2026-12-07",
   "published": "2026-09-20"
  },
+ "/service-areas/hudson-ma/air-duct-cleaning/": {
+  "modified": "2026-12-15",
+  "published": "2026-09-20"
+ },
  "/service-areas/hudson-ma/carpet-cleaning/": {
   "modified": "2026-12-07",
   "published": "2026-09-23"
@@ -514,6 +726,10 @@
  "/service-areas/hudson-ma/mold-remediation/": {
   "modified": "2026-12-07",
   "published": "2026-09-20"
+ },
+ "/service-areas/hudson-ma/roofing/": {
+  "modified": "2026-12-15",
+  "published": "2026-09-23"
  },
  "/service-areas/hudson-ma/upholstery-cleaning/": {
   "modified": "2026-12-07",
@@ -531,9 +747,21 @@
   "modified": "2026-12-07",
   "published": "2026-09-23"
  },
+ "/service-areas/leominster-ma/general-contracting/": {
+  "modified": "2026-12-15",
+  "published": "2026-09-23"
+ },
+ "/service-areas/leominster-ma/lead-paint-abatement/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
  "/service-areas/leominster-ma/mold-remediation/": {
   "modified": "2026-12-07",
   "published": "2026-09-22"
+ },
+ "/service-areas/leominster-ma/roofing/": {
+  "modified": "2026-12-15",
+  "published": "2026-09-23"
  },
  "/service-areas/leominster-ma/upholstery-cleaning/": {
   "modified": "2026-12-07",
@@ -543,9 +771,53 @@
   "modified": "2026-12-07",
   "published": "2026-09-22"
  },
+ "/service-areas/lexington-ma/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/lexington-ma/air-duct-cleaning/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/lexington-ma/asbestos-abatement/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/lexington-ma/carpet-cleaning/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/lexington-ma/general-contracting/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/lexington-ma/mold-remediation/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/lexington-ma/roofing/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/lexington-ma/upholstery-cleaning/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/lexington-ma/water-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
  "/service-areas/marlborough-ma/": {
   "modified": "2026-12-07",
   "published": "2026-09-20"
+ },
+ "/service-areas/marlborough-ma/air-duct-cleaning/": {
+  "modified": "2026-12-15",
+  "published": "2026-09-20"
+ },
+ "/service-areas/marlborough-ma/asbestos-abatement/": {
+  "modified": "2026-12-15",
+  "published": "2026-09-23"
  },
  "/service-areas/marlborough-ma/carpet-cleaning/": {
   "modified": "2026-12-07",
@@ -558,6 +830,10 @@
  "/service-areas/marlborough-ma/fire-damage-restoration/": {
   "modified": "2026-12-07",
   "published": "2026-09-20"
+ },
+ "/service-areas/marlborough-ma/general-contracting/": {
+  "modified": "2026-12-15",
+  "published": "2026-09-23"
  },
  "/service-areas/marlborough-ma/mold-remediation/": {
   "modified": "2026-12-07",
@@ -574,6 +850,10 @@
  "/service-areas/marlborough-ma/water-damage-restoration/": {
   "modified": "2026-12-07",
   "published": "2026-09-20"
+ },
+ "/service-areas/marlborough-ma/water-leak-detection/": {
+  "modified": "2026-12-15",
+  "published": "2026-09-23"
  },
  "/service-areas/maynard-ma/": {
   "modified": "2026-12-07",
@@ -610,6 +890,10 @@
  "/service-areas/milford-ma/fire-damage-restoration/": {
   "modified": "2026-12-07",
   "published": "2026-09-20"
+ },
+ "/service-areas/milford-ma/general-contracting/": {
+  "modified": "2026-12-15",
+  "published": "2026-09-23"
  },
  "/service-areas/milford-ma/mold-remediation/": {
   "modified": "2026-12-07",
@@ -759,6 +1043,10 @@
   "modified": "2026-12-07",
   "published": "2026-08-11"
  },
+ "/service-areas/newton-ma/asbestos-abatement/": {
+  "modified": "2026-12-15",
+  "published": "2026-09-23"
+ },
  "/service-areas/newton-ma/biohazard-cleanup/": {
   "modified": "2026-12-07",
   "published": "2026-08-11"
@@ -811,9 +1099,25 @@
   "modified": "2026-12-07",
   "published": "2026-08-11"
  },
+ "/service-areas/north-attleborough-town-ma/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/north-attleborough-town-ma/water-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
  "/service-areas/north-brookfield-ma/": {
   "modified": "2026-12-07",
   "published": "2026-10-04"
+ },
+ "/service-areas/north-brookfield-ma/asbestos-abatement/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/north-brookfield-ma/lead-paint-abatement/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
  },
  "/service-areas/north-brookfield-ma/water-damage-restoration/": {
   "modified": "2026-12-07",
@@ -863,6 +1167,10 @@
   "modified": "2026-12-07",
   "published": "2026-08-01"
  },
+ "/service-areas/oxford-ma/lead-paint-abatement/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
  "/service-areas/oxford-ma/mold-remediation/": {
   "modified": "2026-12-07",
   "published": "2026-08-01"
@@ -887,6 +1195,10 @@
   "modified": "2026-12-07",
   "published": "2026-09-30"
  },
+ "/service-areas/palmer-town-ma/lead-paint-abatement/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
  "/service-areas/palmer-town-ma/storm-damage-restoration/": {
   "modified": "2026-12-07",
   "published": "2026-09-22"
@@ -899,9 +1211,141 @@
   "modified": "2026-12-07",
   "published": "2026-09-22"
  },
+ "/service-areas/pascoag-ri/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/pascoag-ri/water-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/pawtucket-ri/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/pawtucket-ri/asbestos-abatement/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/pawtucket-ri/carpet-cleaning/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/pawtucket-ri/fire-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/pawtucket-ri/lead-paint-abatement/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/pawtucket-ri/roofing/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/pawtucket-ri/storm-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/pawtucket-ri/water-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/providence-ri/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/providence-ri/air-duct-cleaning/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/providence-ri/asbestos-abatement/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/providence-ri/carpet-cleaning/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/providence-ri/fire-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/providence-ri/general-contracting/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/providence-ri/lead-paint-abatement/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/providence-ri/mold-remediation/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/providence-ri/reconstruction/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/providence-ri/roofing/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/providence-ri/storm-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/providence-ri/upholstery-cleaning/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/providence-ri/water-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/putnam-ct/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/putnam-ct/carpet-cleaning/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/putnam-ct/lead-paint-abatement/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/putnam-ct/water-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/quinebaug-ct/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/quinebaug-ct/water-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
  "/service-areas/rutland-ma/": {
   "modified": "2026-12-07",
   "published": "2026-10-03"
+ },
+ "/service-areas/rutland-ma/carpet-cleaning/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/rutland-ma/mold-remediation/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/rutland-ma/roofing/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/rutland-ma/upholstery-cleaning/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
  },
  "/service-areas/rutland-ma/water-damage-restoration/": {
   "modified": "2026-12-07",
@@ -939,6 +1383,10 @@
   "modified": "2026-12-07",
   "published": "2026-08-01"
  },
+ "/service-areas/shrewsbury-ma/general-contracting/": {
+  "modified": "2026-12-15",
+  "published": "2026-08-01"
+ },
  "/service-areas/shrewsbury-ma/mold-remediation/": {
   "modified": "2026-12-07",
   "published": "2026-08-01"
@@ -962,6 +1410,14 @@
  "/service-areas/shrewsbury-ma/water-damage-restoration/": {
   "modified": "2026-12-07",
   "published": "2026-08-01"
+ },
+ "/service-areas/south-woodstock-ct/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/south-woodstock-ct/water-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
  },
  "/service-areas/southborough-ma/": {
   "modified": "2026-12-07",
@@ -1035,6 +1491,10 @@
   "modified": "2026-12-07",
   "published": "2026-09-20"
  },
+ "/service-areas/southbridge-town-ma/lead-paint-abatement/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
  "/service-areas/southbridge-town-ma/mold-remediation/": {
   "modified": "2026-12-07",
   "published": "2026-09-20"
@@ -1058,6 +1518,22 @@
  "/service-areas/spencer-ma/": {
   "modified": "2026-12-07",
   "published": "2026-10-02"
+ },
+ "/service-areas/spencer-ma/asbestos-abatement/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/spencer-ma/carpet-cleaning/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/spencer-ma/lead-paint-abatement/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/spencer-ma/roofing/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
  },
  "/service-areas/spencer-ma/water-damage-restoration/": {
   "modified": "2026-12-07",
@@ -1091,13 +1567,61 @@
   "modified": "2026-12-07",
   "published": "2026-10-03"
  },
+ "/service-areas/upton-ma/carpet-cleaning/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/upton-ma/roofing/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
  "/service-areas/upton-ma/water-damage-restoration/": {
   "modified": "2026-12-07",
   "published": "2026-10-03"
  },
+ "/service-areas/valley-falls-ri/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/valley-falls-ri/asbestos-abatement/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/valley-falls-ri/water-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/waltham-ma/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/waltham-ma/carpet-cleaning/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/waltham-ma/general-contracting/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/waltham-ma/mold-remediation/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/waltham-ma/roofing/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/waltham-ma/water-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
  "/service-areas/ware-ma/": {
   "modified": "2026-12-07",
   "published": "2026-09-21"
+ },
+ "/service-areas/ware-ma/asbestos-abatement/": {
+  "modified": "2026-12-15",
+  "published": "2026-09-23"
  },
  "/service-areas/ware-ma/carpet-cleaning/": {
   "modified": "2026-12-07",
@@ -1106,6 +1630,18 @@
  "/service-areas/ware-ma/emergency-water-removal/": {
   "modified": "2026-12-07",
   "published": "2026-09-30"
+ },
+ "/service-areas/ware-ma/lead-paint-abatement/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/ware-ma/mold-remediation/": {
+  "modified": "2026-12-15",
+  "published": "2026-09-21"
+ },
+ "/service-areas/ware-ma/roofing/": {
+  "modified": "2026-12-15",
+  "published": "2026-09-23"
  },
  "/service-areas/ware-ma/storm-damage-restoration/": {
   "modified": "2026-12-07",
@@ -1122,6 +1658,34 @@
  "/service-areas/webster-ma/": {
   "modified": "2026-12-07",
   "published": "2026-10-03"
+ },
+ "/service-areas/webster-ma/air-duct-cleaning/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/webster-ma/asbestos-abatement/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/webster-ma/carpet-cleaning/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/webster-ma/general-contracting/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/webster-ma/lead-paint-abatement/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/webster-ma/mold-remediation/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/webster-ma/roofing/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
  },
  "/service-areas/webster-ma/water-damage-restoration/": {
   "modified": "2026-12-07",
@@ -1158,6 +1722,10 @@
  "/service-areas/wellesley-ma/fire-damage-restoration/": {
   "modified": "2026-12-07",
   "published": "2026-08-11"
+ },
+ "/service-areas/wellesley-ma/general-contracting/": {
+  "modified": "2026-12-15",
+  "published": "2026-09-23"
  },
  "/service-areas/wellesley-ma/mold-remediation/": {
   "modified": "2026-12-07",
@@ -1311,6 +1879,10 @@
   "modified": "2026-12-07",
   "published": "2026-09-20"
  },
+ "/service-areas/whitinsville-ma/lead-paint-abatement/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
  "/service-areas/whitinsville-ma/mold-remediation/": {
   "modified": "2026-12-07",
   "published": "2026-09-20"
@@ -1326,6 +1898,30 @@
  "/service-areas/whitinsville-ma/water-damage-restoration/": {
   "modified": "2026-12-07",
   "published": "2026-09-20"
+ },
+ "/service-areas/woonsocket-ri/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/woonsocket-ri/asbestos-abatement/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/woonsocket-ri/lead-paint-abatement/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/woonsocket-ri/mold-remediation/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/woonsocket-ri/storm-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/woonsocket-ri/water-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
  },
  "/service-areas/worcester-ma/": {
   "modified": "2026-12-07",
@@ -1366,6 +1962,10 @@
  "/service-areas/worcester-ma/general-contracting/": {
   "modified": "2026-12-07",
   "published": "2026-08-01"
+ },
+ "/service-areas/worcester-ma/lead-paint-abatement/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
  },
  "/service-areas/worcester-ma/mold-remediation/": {
   "modified": "2026-12-07",
