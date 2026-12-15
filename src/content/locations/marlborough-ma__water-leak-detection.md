@@ -1,0 +1,24 @@
+---
+archetype: "service-area-service"
+title: "Water Leak Detection in Marlborough, MA | QCI Restoration"
+h1: "Water Leak Detection in Marlborough"
+meta_description: "Water leak detection in Marlborough, MA. Insurance billing accepted. Call (508) 756-8800."
+primary_keyword: "water leak detection marlborough"
+secondary_keywords: ["leak detection", "hidden water leak", "slab leak detection", "water leak in wall", "leak detection service"]
+search_intent: "local_emergency"
+priority: 4.9
+plan_hash: "51450315d09ea064"
+generated_at: "2026-12-15T15:49:56.222894+00:00"
+manual_override: false
+internal_links: ["/services/water-leak-detection/", "/service-areas/marlborough-ma/", "/service-areas/marlborough-ma/fire-damage-restoration/", "/service-areas/marlborough-ma/mold-remediation/", "/contact/"]
+breadcrumb: [{"name": "Home", "url": "/"}, {"name": "Service Areas", "url": "/service-areas/"}, {"name": "Marlborough", "url": "/service-areas/marlborough-ma/"}, {"name": "Water Leak Detection"}]
+faq: []
+area_slug: "marlborough-ma"
+service_slug: "water-leak-detection"
+city: "Marlborough"
+state: "MA"
+service_display: "Water Leak Detection"
+---
+<!-- Page body not yet generated. Run `build_site.py render --slug quality-contracting-inc` to populate. The frontmatter above is the source-of-truth metadata from the plan. -->
+
+Placeholder content for Water Leak Detection in Marlborough.
