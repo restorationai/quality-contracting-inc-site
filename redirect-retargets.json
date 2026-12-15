@@ -89,12 +89,6 @@
   "why": "dead-target heal (backfill)",
   "at": "2026-10-03"
  },
- "/service-areas/hudson-ma/air-duct-hvac-cleaning": {
-  "planned": "/service-areas/hudson-ma/air-duct-cleaning/",
-  "now": "/service-areas/hudson-ma/water-damage-restoration/",
-  "why": "dead-target heal (backfill)",
-  "at": "2026-10-03"
- },
  "/service-areas/hudson-ma/contents-restoration-storage": {
   "planned": "/service-areas/hudson-ma/contents-restoration/",
   "now": "/service-areas/hudson-ma/water-damage-restoration/",
@@ -122,12 +116,6 @@
  "/service-areas/leominster-ma/water-cleanup": {
   "planned": "/service-areas/leominster-ma/emergency-water-removal/",
   "now": "/service-areas/leominster-ma/water-damage-restoration/",
-  "why": "dead-target heal (backfill)",
-  "at": "2026-10-03"
- },
- "/service-areas/marlborough-ma/air-duct-hvac-cleaning": {
-  "planned": "/service-areas/marlborough-ma/air-duct-cleaning/",
-  "now": "/service-areas/marlborough-ma/water-damage-restoration/",
   "why": "dead-target heal (backfill)",
   "at": "2026-10-03"
  },
