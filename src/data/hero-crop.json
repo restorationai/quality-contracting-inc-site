@@ -1,0 +1,23 @@
+{
+  "src": "/images/hero-bg.webp",
+  "phone": "/images/hero-bg-phone.webp",
+  "v": "20261221",
+  "hero_sha": "5063e7230963f935ae88835c0a49d81d51cfb833e95ba93fd64b3aeb1b9dd2a9",
+  "subject": "QCI Restoration branded van fleet",
+  "box": [
+    0.2435,
+    0.37,
+    0.9204,
+    0.78
+  ],
+  "fits": true,
+  "whole": false,
+  "aspect": 1.35,
+  "rect": [
+    339,
+    0,
+    1376,
+    768
+  ],
+  "keep_top": 0.8
+}
