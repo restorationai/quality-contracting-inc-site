@@ -1,7 +1,7 @@
 ---
 archetype: "contact"
 title: "Contact QCI Restoration | Restoration in Auburn"
-h1: "Contact QCI Restoration"
+h1: "Contact Quality Contracting, Inc."
 meta_description: "Call (508) 756-8800 for restoration services in Auburn and surrounding areas. Direct insurance billing."
 primary_keyword: "quality contracting, inc. contact"
 secondary_keywords: ["restoration company contact"]
