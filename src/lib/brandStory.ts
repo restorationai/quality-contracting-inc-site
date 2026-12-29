@@ -14,6 +14,7 @@ type Story = {
   community?: Linked[];
   responseMinutes?: number | null;
   freeEstimates?: boolean | null;
+  memberships?: Linked[];
 };
 
 // optional file: a site without it builds as before
@@ -25,6 +26,9 @@ export const storyTagline: string = String(S.tagline || "").trim();
 export const sellingPoints: Linked[] = (S.sellingPoints || []).filter(ok);
 export const guarantees: Guarantee[] = (S.guarantees || []).filter(ok);
 export const community: Linked[] = (S.community || []).filter(ok);
+// MEMBER OF (12-14, AI Search's spec): approved memberships, each with its member-directory page (the
+// approver passed the link). Shown on their own "Member of" line, never in the credentials line.
+export const memberships: Linked[] = (S.memberships || []).filter((m) => ok(m) && /^https?:\/\//.test(String(m.url || "")));
 const _rm = Number(S.responseMinutes);
 // approved on-site minutes; null = the site keeps what it said before
 export const storyResponseMinutes: number | null = Number.isFinite(_rm) && _rm > 0 ? Math.round(_rm) : null;

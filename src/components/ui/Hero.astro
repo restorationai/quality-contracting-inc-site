@@ -8,6 +8,7 @@ import { Phone } from "@lucide/astro";
 interface Props {
   title: string;
   subtitle?: string;
+  tagline?: string;
   isSensitive?: boolean;
   backgroundImage?: string;
   /** Hide the small insurance line under the CTA when a page already carries
@@ -15,7 +16,9 @@ interface Props {
   showInsuranceNote?: boolean;
 }
 
-const { title, subtitle, isSensitive = false, backgroundImage, showInsuranceNote = true } = Astro.props;
+const { title, subtitle: subtitleProp, tagline, isSensitive = false, backgroundImage, showInsuranceNote = true } = Astro.props;
+// the approved brand-story tagline (homepage only) takes the subtitle's place
+const subtitle = tagline || subtitleProp;
 // Optional brand-level trust subheadline (e.g. insurance preferred-vendor
 // status). Renders only when brand.insuranceTrustLine is set.
 const trustLine = (brand as any).insuranceTrustLine as string | undefined;
@@ -57,7 +60,7 @@ const p4V = p4Phone ? (String(p4Layout.phone || "A").trim().toUpperCase() === "B
     {p4V === "B" && (
       <div class="absolute inset-0 z-0 md:hidden overflow-hidden" aria-hidden="true" data-hero-backdrop>
         <img src={p4Phone} alt="" class="absolute inset-x-0 top-0 w-full h-[78%] object-cover object-bottom scale-110 blur-xl" loading="eager" decoding="async" />
-        <div class="absolute inset-0 bg-gradient-to-b from-dark-950/0 via-dark-950/55 via-55% to-dark-950 to-90%"></div>
+        <div class="absolute inset-0 bg-gradient-to-b from-dark-950/45 via-dark-950/80 via-45% to-dark-950 to-80%"></div>
       </div>
     )}
     <div class={p4Phone ? (p4V === "B" ? "absolute inset-0 z-0 max-md:relative max-md:w-full max-md:aspect-[27/20] max-md:max-h-[40vh] max-md:[mask-image:linear-gradient(to_bottom,#000_62%,transparent)]" : "absolute inset-0 z-0 max-md:relative max-md:w-full max-md:aspect-[27/20] max-md:max-h-[40vh]") : "absolute inset-0 z-0"} data-hero-media={p4Phone ? "" : undefined} data-hero-variant={p4Phone ? p4V : undefined}>
@@ -69,7 +72,7 @@ const p4V = p4Phone ? (String(p4Layout.phone || "A").trim().toUpperCase() === "B
       ) : (
         <img src={backgroundImage} srcset={bg.srcset} sizes={bg.srcset ? "100vw" : undefined} alt="Background" class="w-full h-full object-cover object-[center_25%]" loading="eager" fetchpriority="high" decoding="async" />
       )}
-      <div class={p4V === "B" ? "absolute inset-0 bg-dark-900/30 max-md:bg-dark-900/10" : "absolute inset-0 bg-dark-900/30"}></div>
+      <div class="absolute inset-0 bg-dark-900/30"></div>
       {/* phones (A): the photo fades into the headline band below it */}
       {p4V === "A" && <div class="absolute inset-x-0 bottom-0 h-1/4 bg-gradient-to-b from-transparent to-dark-950 md:hidden"></div>}
     </div>

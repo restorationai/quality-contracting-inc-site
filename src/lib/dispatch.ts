@@ -4,6 +4,7 @@
 // data-gated on brand.ts fields (hours, certifications, primaryCity) — nothing
 // invents a capability the client doesn't actually have.
 import { brand } from "./brand";
+import { onsiteMinutes } from "./brandStory";
 
 // Same 24/7 gate the Header announcement bar uses (brand.hours is the source
 // of truth; scheduled-hours trades like construction never make emergency claims).
@@ -26,8 +27,8 @@ export function dispatchSentence(city: string): string {
   const hq = isHqCity(city);
   if (is247) {
     return hq
-      ? `Our ${crewLabel} are headquartered right here in ${city} and are typically on-site within 60 minutes of your call.`
-      : `Our ${crewLabel} are dispatched from our ${brand.primaryCity}, ${brand.primaryState} headquarters and are typically on-site in ${city} within 60 minutes of your call.`;
+      ? `Our ${crewLabel} are headquartered right here in ${city} and are typically on-site within ${onsiteMinutes(60)} minutes of your call.`
+      : `Our ${crewLabel} are dispatched from our ${brand.primaryCity}, ${brand.primaryState} headquarters and are typically on-site in ${city} within ${onsiteMinutes(60)} minutes of your call.`;
   }
   return hq
     ? `Our ${crewLabel} are headquartered right here in ${city} and take on projects across the surrounding area.`

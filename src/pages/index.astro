@@ -20,6 +20,7 @@ import RecentWork from "~/components/RecentWork.astro";
 import ProudlyServing from "~/components/ui/ProudlyServing.astro";
 import ReviewsSection from "~/components/ui/ReviewsSection.astro";
 import { brand } from "~/lib/brand";
+import { storyTagline } from "~/lib/brandStory";
 import { googleNameOr } from "~/lib/siteName";
 import homepageServices from "~/data/homepage-services.json";
 import { workPairs } from "~/data/work";
@@ -71,7 +72,7 @@ const faqItems = homeFaq();
       per the client's image-style-guide.md "Homepage hero" spec, uploaded to
       R2 at brand/hero-fleet.webp and referenced via brand.imagesBase — or
       dropped into public/images/hero-bg.webp if R2 isn't provisioned yet. */}
-  <Hero title={homeH1} subtitle={homeMeta} backgroundImage="/images/hero-bg.webp" showInsuranceNote={false} />
+  <Hero title={homeH1} subtitle={homeMeta} tagline={storyTagline} backgroundImage="/images/hero-bg.webp" showInsuranceNote={false} />
 
   {/* Fran (08-21 email + 09-01 call): insurance compatibility as a PROMINENT
       full-width banner, not fine print — per his screenshot example. */}

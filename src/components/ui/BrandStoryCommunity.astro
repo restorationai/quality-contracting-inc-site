@@ -1,0 +1,17 @@
+---
+// The approved community facts (Santino 2026-12-07), right under the About
+// section's credentials line: plain words, proof link when on file.
+// Renders nothing when the store has none.
+import { community } from "~/lib/brandStory";
+interface Props { class?: string }
+const { class: cls = "" } = Astro.props;
+const link = "underline decoration-dotted underline-offset-4 hover:opacity-80";
+const end = (t: string) => (/[.!?]$/.test(t.trim()) ? "" : ".");
+---
+{community.length > 0 && (
+  <p data-rankai="community" class={`not-prose m-0 text-sm md:text-base leading-snug font-semibold opacity-80 ${cls}`}>
+    {community.map((c, n) => (
+      <>{n > 0 ? " " : ""}{c.url ? <a href={c.url} target="_blank" rel="noopener" class={link}>{c.text}</a> : c.text}{end(c.text)}</>
+    ))}
+  </p>
+)}

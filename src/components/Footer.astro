@@ -1,5 +1,6 @@
 ---
 import { brand } from "~/lib/brand";
+import { storyTagline } from "~/lib/brandStory";
 import { googleNameOr } from "~/lib/siteName";
 import { footerAvailability } from "~/lib/availability";
 import { getCollection } from "astro:content";
@@ -28,7 +29,7 @@ const IG_ICON = `<svg width="18" height="18" viewBox="0 0 24 24" fill="currentCo
         <img src={brand.logoUrl} alt={`${googleNameOr(brand.displayName)} logo`} class="h-16 md:h-20 w-auto mb-6" width="48" height="48" loading="lazy" />
       )}
       <div class="font-display text-2xl font-black tracking-tight text-navy-900" data-rankai="footer-name">{googleNameOr(brand.displayName)}</div>
-      <p class="mt-4 text-navy-900/70 text-sm leading-relaxed mb-0">{brand.tagline}</p>
+      <p class="mt-4 text-navy-900/70 text-sm leading-relaxed mb-0">{storyTagline || brand.tagline}</p>
       {/* SERVICE REGION (11-19): where we work AND where the office is; the
           address block below stays the NAP. */}
       {serviceRegion && (
