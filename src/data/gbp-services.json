@@ -2,6 +2,7 @@
   "air-duct-cleaning": [
     "Air Duct & HVAC Cleaning",
     "Dryer Vent Cleaning",
+    "HEPA Vacuuming",
     "HVAC Cleaning"
   ],
   "asbestos-abatement": [
@@ -76,13 +77,17 @@
     "Mold Removal Behind Walls"
   ],
   "odor-removal": [
+    "Cigarette Smoke Odor Removal",
     "Odor Control & Deodorization",
+    "Pet Odor Removal",
     "Smoke Odor Removal"
   ],
   "roofing": [
+    "Metal Roofing",
     "Roof Repair",
     "Roof Replacement",
-    "Roofing Contractor"
+    "Roofing Contractor",
+    "Shingle Roofing"
   ],
   "sewage-cleanup": [
     "Basement Sewage Cleanup",
@@ -98,6 +103,9 @@
     "Hurricane Damage Restoration",
     "Storm & Wind Damage Restoration",
     "Wind Damage Repair"
+  ],
+  "trauma-scene-cleanup": [
+    "Crime Scene Cleanup"
   ],
   "vandalism-graffiti-removal": [
     "Graffiti Removal"
