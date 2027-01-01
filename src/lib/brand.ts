@@ -95,7 +95,7 @@ export const brand = {
   // GBP rating fields — synced from the live Google Business Profile by
   // scripts/sync_brand_reviews.py; never hand-edited (real ratings only).
   gbpRatingValue: "4.6",
-  gbpReviewCount: "140",
+  gbpReviewCount: "139",
   gbpReviews: [
     { author: "Rachel", rating: 5, text: "They were professional, easy to work with, and remained in communication throughout my project.", when: "November 2026" },
     { author: "Meaghan", rating: 5, text: "We had a puff back claim at our house and Quality came to clean all the damaged rooms. From the day one when John and Amy showed up to explain the process and reassure us that they will take care of everything. To The next day, when Luis and Mason and the entire crew, showed up. On time, they…", when: "November 2026" },
